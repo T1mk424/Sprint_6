@@ -56,17 +56,14 @@ class BasePage:
         handles = self.driver.window_handles
         if len(handles) > 1:
             self.driver.switch_to.window(handles[-1])
-        return self
 
     @allure.step("Закрытие текущего окна")
     def close_current_window(self):
         self.driver.close()
-        return self
 
     @allure.step("Переключение на главное окно")
     def switch_to_main_window(self):
         self.driver.switch_to.window(self.driver.window_handles[0])
-        return self
 
     @allure.step("Получение элемента по индексу из списка")
     def get_element_by_index(self, locator, index):

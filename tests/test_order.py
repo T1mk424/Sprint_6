@@ -8,8 +8,8 @@ class TestOrder:
     
     @allure.title("Оформление заказа через верхнюю кнопку")
     @allure.description("Проверка позитивного сценария заказа через кнопку вверху страницы")
-    @pytest.mark.parametrize("order_data", 
-        [OrderData.ORDER_1, OrderData.ORDER_2], 
+    @pytest.mark.parametrize("order_data",
+        OrderData.ORDER_DATA,
         ids=["order_1", "order_2"]
     )
     def test_order_via_top_button(self, home_page, order_page, order_data):
@@ -21,8 +21,8 @@ class TestOrder:
     
     @allure.title("Оформление заказа через нижнюю кнопку")
     @allure.description("Проверка позитивного сценария заказа через кнопку внизу страницы")
-    @pytest.mark.parametrize("order_data", 
-        [OrderData.ORDER_1, OrderData.ORDER_2], 
+    @pytest.mark.parametrize("order_data",
+        OrderData.ORDER_DATA,
         ids=["order_1", "order_2"]
     )
     def test_order_via_bottom_button(self, home_page, order_page, order_data):

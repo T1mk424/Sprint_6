@@ -14,13 +14,17 @@ UI-автотесты на **Selenium WebDriver + pytest + POM + Allure** для
 
 ```
 Sprint_5/
-├── conftest.py                  # фикстуры для работы с драйвером
+├── conftest.py                            # фикстуры для работы с драйвером
 ├── data/
-    └── test_data.py             # данные для тестов - заказы, URL, вопросы и ответы для аккордеона
-├── requirements.txt             # зависимости
+│   └── test_data.py                       # данные для тестов - заказы, URL, вопросы и ответы для аккордеона
+├── locators/
+│   ├── home_page_locators.py              # локаторы домашней страницы
+│   ├── order_page_locators.py             # локаторы страницы заказа
+│   └── order_status_page_locators.py      # локаторы страницы статуса заказа
+├── requirements.txt                       # зависимости
 ├── pages/
     ├── base_page.py              # основная страница приложения
-    ├── home_page.py              # аккордеон
+    ├── home_page.py              # домашная страница и аккордеон
     ├── order_page.py             # страница заказа
 │   └── order_status_page.py      # страница статуса заказа
 └── tests/
